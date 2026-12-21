@@ -673,3 +673,183 @@
 - Dual-agent QA: Edge CDP `http://127.0.0.1:9222/json/list` reachable (31 targets verified via escalated shell), including `(2) Chat — Bobbi | https://muse.ai/`. No tabs closed, no debate posted — external send needs automated checks + unanimous 2+ model pass per ladder, plus Robert decides. No build (no CI/Makefile/package manifest in tree).
 - Shipped: this HANDOFF entry only (commit/push handled as separate leg below). No deploys, no sends, no plan/pricing changes.
 - Still blocked on Robert: extend-vs-retro + Pre-gate 5 answers in `CLOSEOUT_2026-12-13.md`; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a296a3)
+
+- Re-read `README.md`, `PLAN.md` ss1-7, `TODO.md` (all boxes still unchecked), `VERSION.md` (`0.1.0`), `CLOSEOUT_2026-12-13.md`, `RETRO_2026-12-14.md`, `HANDOFF.md` tail first-hand. Window closed 2026-12-14; docs-only repo, no code to build.
+- `muse.powershell` unavailable (`sandbox enforcement unavailable: windows_elevated setup_required`, environment failure, not retried). No git status/log, no build/test, no commit/push — failed leg stops there per the ladder.
+- Edge CDP `http://127.0.0.1:9222/json/list` reachable via `muse.web_fetch` (200 OK). Visible targets are local Omnifeed pages (`http://127.0.0.1:3000/`); full target list truncated in fetch output, so Muse.ai-tab presence is unverified this pass. No tabs touched, nothing posted — external sends need Robert anyway.
+- Secrets sweep via `muse.search` (sk-|api-key|password|secret|token|private-key): only guardrail/plan prose, no credential values in tree. Nothing copied anywhere.
+- Portfolio (CWD-only): Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree. No UI/server surfaces in this repo, so parity-first audit and route-crawl legs do not apply here.
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing/plan changes.
+- Still blocked on Robert: extend-vs-retro + Pre-gate 5 answers in `CLOSEOUT_2026-12-13.md`; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a296be)
+
+- Re-read `README.md`, `PLAN.md` ss1-7, `TODO.md` (all boxes still unchecked), `VERSION.md` (`0.1.0`), `CLOSEOUT_2026-12-13.md`, `RETRO_2026-12-14.md`, `HANDOFF.md` tail first-hand. Window closed 2026-12-14; docs-only repo, no code to build.
+- Workflow fan-out attempted first (4 primaries + critic + synthesis); all 4 primaries failed at launch (`windows_elevated setup_required`), critic/synthesis correctly returned incomplete with zero evidence. No portfolio claims accepted from that run.
+- `muse.powershell` unavailable this session (same sandbox failure, not retried). No git status/log, no build/test, no commit/push — failed leg stops there per the ladder, left uncommitted for review.
+- `muse.web_fetch` to Edge CDP `:9222/json/list` blocked on approval in this headless run; Muse.ai-tab presence unverified this pass, nothing posted. `muse.search` code-extension sweep returned empty (docs-only tree confirmed).
+- Secrets sweep via `muse.search` (password|api-key|secret|private|ghp_|sk-): only guardrail/plan prose, no credential values in tree. Nothing copied anywhere.
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing/plan changes.
+- Still blocked on Robert: extend-vs-retro + Pre-gate 5 answers in `CLOSEOUT_2026-12-13.md`; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a2972e)
+
+- Re-read `AGENTS.md`, `BUILDER-PROMPT.md`, `prompts.txt`, `README.md`, `PLAN.md` ss1-7, `TODO.md` (all boxes still unchecked), `VERSION.md` (`0.1.0`), `CLOSEOUT_2026-12-13.md`, `RETRO_2026-12-14.md`, `HANDOFF.md` tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable UI/server surfaces in-tree.
+- Workflow fan-out attempted first (discovery + gap + tier primaries + synthesis); all children failed at launch (`windows_elevated setup_required` sandbox enforcement). Fell back to inline `muse.read_file`/`muse.search` verification this pass — no claims accepted from the failed workflow run.
+- `muse.powershell` unavailable (`sandbox enforcement unavailable: windows_elevated setup_required`, environment failure, not retried). No git fetch/pull, no submodule update, no build/test, no commit/push — failed leg stops there per the ladder, left uncommitted for review.
+- `muse.web_fetch` to Edge CDP `:9222/json/list` blocked on approval in this headless run; Muse.ai-tab presence unverified, nothing posted, existing tabs untouched. No multi-model debate, no dual-agent QA this pass — consensus would be advisory only; Robert decides.
+- Secrets sweep via `muse.search` (password|api_key|secret|token|private|vault): only guardrail/plan prose, no credential values in tree. Nothing copied anywhere.
+- Portfolio (CWD-only): Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/operations work lives outside this tree. No parity-first UI audit or route crawl applies here.
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing/plan changes.
+- Still blocked on Robert: extend-vs-retro + Pre-gate 5 answers in `CLOSEOUT_2026-12-13.md`; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 - Loop directive pass (Muse Code session 01a2974b)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all 30 boxes still unchecked, verified via search), VERSION.md (0.1.0), CLOSEOUT, RETRO, AGENTS, BUILDER-PROMPT/prompts.txt, HANDOFF tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- Git: .git/HEAD is refs/heads/main; .git/logs/HEAD shows seed e7109f6 plus origin fast-forward 3f75625 plus loop-pass commit 743afa8. No .gitmodules or build manifests; no submodules. Standard shell fails with windows_elevated setup_required, not retried. No new fetch or commit this pass.
+- Portfolio CWD-only: Tier 1 is close-out triage extend-vs-retro blocked on Robert; Tier 2/3 empty in-tree; site and payment work lives outside this tree. No parity-first UI audit or route crawl applies here.
+- Edge CDP 127.0.0.1:9222 reachable via web_fetch (200 OK): Muse tab at https://muse.ai/ present plus local pages. No tabs closed, nothing posted. External send needs checks plus 2-model pass plus Robert.
+- Secrets sweep via search: only plan and guardrail prose, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a2976b)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required); not retried per runtime guidance. No git fetch/pull, no submodule update, no build/test, no commit/push — failed leg stops there per the ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via web_fetch (200 OK): Muse tab present (title Muse, https://muse.ai/), plus 127.0.0.1:5002, 127.0.0.1:3000/5190, about:blank tabs. No tabs closed, nothing posted — external send needs checks plus 2-model pass plus Robert; consensus advisory only.
+- Read-only site check: https://hypernexus.site fetched 200 OK; homepage shows 14-day $1 trial then $50/seat/mo, differing from plan pricing/CTAs; /operations status unverified from homepage fetch. Pricing/site direction is Robert-reserved — noted, not changed.
+- Secrets sweep via muse.search (password|secret|api-key|sk-live|ghp_): only plan/guardrail prose, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment work lives outside this tree. No parity-first UI audit or route crawl applies here.
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29788)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required); not retried. No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted.
+- Edge CDP 127.0.0.1:9222/json/list reachable via web_fetch (200 OK): Muse tab present (title Muse, https://muse.ai/, id 74D3612A...), plus 127.0.0.1:5002 and about:blank tabs. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only.
+- Code search for *.html/*.js/*.ts/*.tsx/*.py/*.json returned empty; VISION/MEMORY/ROADMAP/DEPLOY/IDEAS/CHANGELOG absent. No parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (password|api-key|secret|private|sk-|ghp_): only plan/guardrail prose, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a297a3)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md ss1-2, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree. Prism startup context unavailable (no session_bootstrap/MCP, no prism CLI evidence); proceeded with inline verification.
+- muse.powershell unavailable at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via muse.web_fetch (200 OK): Muse tab present (title Muse, https://muse.ai/, id 74D3612A354D4A8FD9E3AC311F4C9DA7), plus 127.0.0.1:5002 Emperor Musk Bot pages and about:blank tabs. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment work lives outside this tree. Code-extension search returned empty; VISION/MEMORY/ROADMAP/DEPLOY/IDEAS/CHANGELOG absent — no parity-first UI audit or route crawl applies here.
+- Secrets sweep via muse.search (password|api[_-]?key|secret|BEGIN.*PRIVATE|sk-live|ghp_): only guardrail/plan prose, no credential values in tree. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a2986c)
+
+- Re-read README.md, PLAN.md, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- Delegated workflow portfolio-autonomous-sweep completed partial with zero inspected evidence: all 5 primary children generated_child_runtime_error (sandbox-unavailable), critic plus gap-followup plus synthesis confirmed empty evidence. No tiers, hygiene, parity, QA, or consensus synthesizable from it. Full report index read back via read_file.
+- muse.powershell unavailable (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP plus Muse.ai dual QA not executed: direct web_fetch to 127.0.0.1:9222/json/list needs approval unavailable in headless run, so no tab inventory, no posting, no route crawl. Prior session noted CDP reachable; this pass status is unknown, not verified.
+- Portfolio CWD-only: Tier 1 equals close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site plus payment work lives outside this tree. VISION/MEMORY/ROADMAP/DEPLOY/IDEAS/CHANGELOG absent; no parity-first UI audit or route crawl applies here.
+- Secrets sweep via muse.search (password|api-key|secret|BEGIN PRIVATE|sk-live|ghp_): only guardrail plus plan prose, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only (prior 01a2986c pass). No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert (prior pass): extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29891)
+
+- Re-read README.md, PLAN.md §§1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md slot, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell unavailable at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via muse.web_fetch (200 OK, verified this pass): generic Muse tab present (title Muse, https://muse.ai/, id 74D3612A354D4A8FD9E3AC311F4C9DA7), plus RealEstateCRM 127.0.0.1:3106, libjruntime 127.0.0.1:18081, Emperor Musk 127.0.0.1:5002, HyperNexus 127.0.0.1:7779, Omnifeed 127.0.0.1:3000, frontend 127.0.0.1:5190, about:blank tabs. No CWD-specific Muse.ai thread verified. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. VISION/MEMORY/ROADMAP/DEPLOY/IDEAS/CHANGELOG absent — no parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (password|secret|api-key|BEGIN PRIVATE|sk-): only guardrail/plan prose, no credential values in tree. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a298b0)
+
+- Re-read README.md, PLAN.md §§1–4 (head), TODO.md (all boxes still unchecked, verified first-hand lines 1–46), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md slot, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per runtime guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via muse.web_fetch (200 OK, verified this pass): generic Muse tab present (title Muse, https://muse.ai/), plus RealEstateCRM 127.0.0.1:3106, libjruntime 127.0.0.1:18081, Emperor Musk 127.0.0.1:5002, about:blank tabs. No CWD-specific Muse.ai thread verified. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only, and no new architectural decision needs debate this pass.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. VISION/MEMORY/ROADMAP/DEPLOY/IDEAS/CHANGELOG absent — no parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (BEGIN PRIVATE KEY, sk-live, ghp_, xox, password/api-key assignments): only prior-cycle sweep log lines in HANDOFF.md, no credential values in tree. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a298da)
+
+- Re-read README.md, PLAN.md §§1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md, REPORT_FINAL.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per runtime guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via muse.web_fetch (200 OK, verified this pass): generic Muse tab present (title Muse, https://muse.ai/, id 74D3612A354D4A8FD9E3AC311F4C9DA7), plus RealEstateCRM 127.0.0.1:3106, libjruntime 127.0.0.1:18081, Emperor Musk 127.0.0.1:5002 x2, HyperNexus 127.0.0.1:7779. No CWD-specific Muse.ai thread verified. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. Code search (*.py/*.js/*.ts/*.json/*.yaml/*.html) returned empty; VISION/MEMORY/ROADMAP/DEPLOY/IDEAS/CHANGELOG absent — no parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (password|api-key|secret|sk-|ghp_|AKIA): only guardrail/plan prose, no credential values in tree. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+### Follow-up (same session): route inventory, site check, ROADMAP, coverage matrix
+
+- Route/manifest inventory (verified via read-only search): file list is Markdown docs + `prompts.txt` only; `route|router|sitemap|nav|sidebar|footer|modal|dashboard|/operations|booking` hits are directive/plan prose, not in-tree surfaces; `*.xml`/`sitemap*`/`robots*` search returned empty. In-tree route manifest: none — nothing to crawl.
+- hypernexus.site + `/operations` check (verified attempt): `muse.web_fetch` to `https://hypernexus.site/` and `https://hypernexus.site/operations` both refused headless approval (`needs approval, no one available`) — status unknown this pass, not verified. No retry; external fetch stays unproven.
+- Gap extraction: created `ROADMAP.md` (triage-ordered milestones, no pricing/plan changes; `TODO.md` checkboxes left untouched). `TODO.md` update: none — no evidence to check any box.
+- Coverage / defect matrix (claims discipline):
+  - In-tree routes crawl (Edge CDP): not applicable — verified empty manifest, zero routes.
+  - In-tree routes crawl (Muse.ai internal browser): not run — verified no CWD thread; posting is an external send needing 2-model pass + Robert.
+  - hypernexus.site + `/operations` (Edge): unknown — fetch blocked headless, no result.
+  - hypernexus.site + `/operations` (Muse.ai): unknown — not dispatched, needs Robert.
+  - Console/network/backend errors: none observed in-tree (verified: no executable code to emit any); external stacks unmeasured.
+  - Defects: P0/P1/P2 none filed in-tree. Sole blocker remains Robert's extend-vs-retro + Pre-gate 5 (reported).
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a2995e)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, ROADMAP.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per runtime guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. No parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search: only plan/guardrail prose, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Edge CDP + Muse.ai dual QA: not run this pass — no browser/CDP verification attempted with shell down; consensus would be advisory only, Robert decides.
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29996)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), ROADMAP.md, CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree. Parallel workflow blocked (all 5 primaries sandbox windows_elevated setup_required); fell back inline. Shell still broken, no git/build/commit/push. Edge CDP fetch needs approval in headless run, not attempted. Secrets sweep clean (prose only). Shipped: this entry only. Blocked on Robert: extend-vs-retro + Pre-gate 5.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29979)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, ROADMAP.md, HANDOFF.md tail (cycles 152-154, 01a29603-01a2995e) first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per runtime guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via muse.web_fetch (200 OK, verified this pass, full target list read back): generic Muse tab present (title Muse, https://muse.ai/, id 74D3612A354D4A8FD9E3AC311F4C9DA7) plus Borg, AngelAgent, libjruntime, RealEstateCRM, Emperor Musk x2, TurntUpToddler, HyperNexus 127.0.0.1:7779, about:blank tabs. No CWD-specific Muse.ai thread. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only, and no new architectural decision needs debate this pass.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. VISION/MEMORY/DEPLOY/IDEAS/CHANGELOG absent by design; no parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (password|api[_-]?key|secret|BEGIN.*PRIVATE|sk-live|Bearer): only guardrail/plan prose plus prior-cycle sweep log lines, no credential values in tree. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29a48)
+
+- Re-read README.md, PLAN.md §§1-7 (partial), TODO.md (all boxes still unchecked), VERSION.md (0.1.0), ROADMAP.md, CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- muse.powershell failed at session start (sandbox enforcement unavailable: windows_elevated setup_required, environment failure, not retried per runtime guidance). No git fetch/pull, submodule update, build/test, commit/push — failed leg stops there per ladder, left uncommitted for review.
+- Edge CDP 127.0.0.1:9222/json/list reachable via muse.web_fetch (200 OK, verified this pass): Lattice, Borg 127.0.0.1:3200, AngelAgent unitedbeats.net, libjruntime 18081, RealEstateCRM 127.0.0.1:3106, Emperor Musk 5002, plus others. No CWD-specific Muse.ai thread in visible list. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only, and no new architectural decision needs debate this pass.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. Code search (*.py/*.js/*.ts/*.json/*.yaml/*.html) returned empty; no parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (password|passwd|secret|api[_-]?key|BEGIN.*PRIVATE|sk-live|ghp_): only guardrail/plan prose plus prior-cycle sweep log lines, no credential values in tree. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29a66)
+
+- Re-read README.md, PLAN.md §§1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), ROADMAP.md, CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- Git (verified via escalated shell this pass): `main...origin/main`, `M HANDOFF.md`, 40+ untracked relay/report files (CATCHUP/REPORT_ENTRY/REPORT_APPEND/STEADY_STATE/FLEET/MUSE plus CLOSEOUT/RETRO/ROADMAP untracked), no submodules. No fetch/pull, no commit/push this pass — HANDOFF-only change left uncommitted for review.
+- Edge CDP 127.0.0.1:9222 reachable via web_fetch (200 OK, verified this pass): Borg, AngelAgent, libjruntime, RealEstateCRM, Lattice, Emperor Musk targets visible; no CWD-specific Muse.ai thread verified. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only, no new architectural decision needs debate.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. No parity-first UI audit or route crawl applies in-tree (verified empty code-extension search).
+- Secrets sweep via search (password|api-key|secret|sk-live|AKIA): only guardrail/plan prose plus prior-cycle sweep log lines, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+
+## 2026-12-21 — Loop directive pass (Muse Code session 01a29abf)
+
+- Re-read README.md, PLAN.md §§1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), ROADMAP.md, CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, HANDOFF.md tail first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- Git (verified via escalated shell this pass): fetch origin OK, `main...origin/main`, `M HANDOFF.md`, 40+ untracked relay/report files unchanged, no submodules (`git submodule status` empty), VERSION.md 0.1.0. No code build/test applies (no *.py/*.js/*.ts/*.json/*.yaml/*.html in-tree per prior verified search).
+- Edge CDP 127.0.0.1:9222/json/list reachable (verified this pass, 200 OK, 48 targets): generic Muse tab present (title Muse, https://muse.ai/), plus MasterBeat, LiquidGov, Borg, AngelAgent, libjruntime, RealEstateCRM, Emperor Musk, TurntUpToddler, HyperNexus 127.0.0.1:7779, about:blank tabs. No CWD-specific thread verified. No tabs closed, nothing posted — posting is external send needing checks plus 2-model pass plus Robert; consensus advisory only, no new architectural decision needs debate.
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. No parity-first UI audit or route crawl applies in-tree.
+- Secrets sweep via muse.search (password|api_key|secret|BEGIN PRIVATE|sk-ant|sk-proj|ghp_): only guardrail/plan prose plus prior-cycle sweep log lines, no credential values. Nothing copied. No .gitignore in tree (compliant).
+- Shipped: this HANDOFF entry only. No commits yet this pass, no deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
