@@ -942,3 +942,13 @@
 - Secrets sweep via muse.search (password|api-key|secret|PRIVATE|sk-|ghp_|AKIA): only guardrail/plan prose plus prior-cycle sweep log lines, no credential values. Nothing copied. No .gitignore in tree (compliant).
 - Shipped: this HANDOFF entry only. No commits yet this pass, no deploys, no sends, no pricing or plan changes.
 - Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence.
+
+## 2026-12-22 - Loop directive pass (Muse Code session 01a29ed2)
+
+- Re-read README.md, VERSION.md (0.1.0), ROADMAP.md, TODO.md (all boxes still unchecked - Pre-gate + Weeks 1-4 + guardrails), HANDOFF.md tail, AGENTS.md, PLAN.md ss1-7, CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, BUILDER-PROMPT.md/prompts.txt slots first-hand. Window closed 2026-12-14 (8 days ago); docs-only plan repo, no executable surfaces in-tree.
+- Git via escalated shell: fetch origin OK, main...origin/main in sync at 5ac1818, no submodules, remote UnitedBeatsLLC/unitedbeats_hypernexus_gtm, branches main + origin/main only. Tracked-tree census: 55x .md + 1x .txt, zero code/config/router/sitemap files - no build, no route crawl, no parity-first UI audit applies in-tree. 40+ untracked relay/report files left untouched (delete-or-keep pending).
+- Edge CDP probe via escalated Invoke-WebRequest failed from sandbox (null-reference error, not proof CDP is down); reported reachable earlier today per 01a29c34/01a29cfb tails. No CWD-specific Muse.ai thread verified by me, no tabs touched, nothing posted (external send needs checks + 2-model pass + Robert).
+- Secrets sweep via muse.search (password|secret|api-key|sk-|PRIVATE|passwd): zero matches in tree. Nothing copied. No .gitignore in tree (compliant).
+- Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. VISION.md/MEMORY.md/DEPLOY.md/IDEAS.md/CHANGELOG.md absent by design.
+- Shipped: this HANDOFF entry only. No deploys, no sends, no pricing or plan changes.
+- Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
