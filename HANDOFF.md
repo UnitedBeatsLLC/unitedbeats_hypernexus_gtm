@@ -952,3 +952,12 @@
 - Portfolio CWD-only: Tier 1 = close-out triage extend-vs-retro (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound work lives outside this tree. VISION.md/MEMORY.md/DEPLOY.md/IDEAS.md/CHANGELOG.md absent by design.
 - Shipped: this HANDOFF entry only. No deploys, no sends, no pricing or plan changes.
 - Still blocked on Robert: extend-vs-retro plus Pre-gate 5 answers in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged first with evidence. Relay-file delete-or-keep decision still pending before first real commit.
+## 2026-12-22 — Loop directive pass (Muse Code session 01a29f8a)
+
+- Re-read README.md, PLAN.md ss1-7, TODO.md (all boxes still unchecked), VERSION.md (0.1.0), ROADMAP.md, CLOSEOUT_2026-12-13.md, RETRO_2026-12-14.md, AGENTS.md, BUILDER-PROMPT.md/prompts.txt first-hand. Window closed 2026-12-14; docs-only plan repo, no executable surfaces in-tree.
+- Git: fetch origin OK, main...origin/main in sync, branches main + origin/main only, no submodules, tracked 8 files. 40+ untracked relay/report files left untouched (not mine to delete).
+- Edge CDP 127.0.0.1:9222/json/list reachable via web_fetch (200 OK this pass). No CWD-specific Muse.ai thread verified. No tabs closed, nothing posted (external send needs checks + 2-model pass + Robert).
+- Secrets sweep via search (password|secret|api-key|sk-|PRIVATE): zero value matches. Nothing copied. No .gitignore in tree (compliant).
+- Portfolio CWD-only: Tier 1 = extend-vs-retro triage (blocked on Robert); Tier 2/3 empty in-tree; site/payment/video/outbound live outside tree. No parity-first UI audit or route crawl applies in-tree (no code/routes/sitemap).
+- Shipped: this HANDOFF entry only. No plan/pricing changes, no deploys, no sends.
+- Still blocked on Robert: extend-vs-retro + Pre-gate 5 in CLOSEOUT_2026-12-13.md; then triage done-but-unlogged with evidence. Relay-file delete-or-keep pending before first real commit.
